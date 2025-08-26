@@ -1,0 +1,55 @@
+{
+  "name": "ecommerce-browser-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser test automation tool for validating critical functionality on ecommerce websites (Shopify/BigCommerce)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:product": "playwright test tests/product-page.test.js",
+    "test:images": "playwright test tests/image-loading.test.js",
+    "test:errors": "playwright test tests/error-detection.test.js",
+    "test:mobile": "playwright test --project=mobile",
+    "test:desktop": "playwright test --project=desktop",
+    "test:site": "node cli-run.js",
+    "config": "node cli-config.js",
+    "run": "node cli-run.js",
+    "run:desktop": "node cli-run.js desktop",
+    "run:mobile": "node cli-run.js mobile",
+    "run:tablet": "node cli-run.js tablet",
+    "report": "playwright show-report",
+    "report:text": "node cli-run.js desktop",
+    "install:browsers": "playwright install",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "ecommerce",
+    "shopify",
+    "bigcommerce",
+    "browser-testing"
+  ],
+  "author": "Ecommerce Automation Team",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "dotenv": "^17.2.1",
+    "eslint": "^8.55.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^6.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

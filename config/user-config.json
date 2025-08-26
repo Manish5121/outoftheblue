@@ -1,0 +1,27 @@
+{
+  "website": {
+    "baseUrl": "https://shop.app",
+    "productUrls": [
+      "https://shop.app/products/92058288145?variantId=714230464529"
+    ],
+    "headers": {},
+    "cookies": []
+  },
+  "test": {
+    "timeouts": {
+      "navigation": 30000,
+      "selector": 10000,
+      "action": 10000,
+      "test": 60000,
+      "assertion": 5000,
+      "imageLoad": 15000,
+      "networkRequest": 10000
+    },
+    "retries": 2,
+    "errorTolerance": {
+      "maxWarnings": 10,
+      "maxNetworkFailures": 5,
+      "maxCriticalErrors": 0
+    }
+  }
+}
